@@ -1,0 +1,57 @@
+{
+  "repo": "Dell-Vostro-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Desktop",
+  "display_name": "Dell Vostro",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Dell Vostro (5 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "intel",
+    "dell",
+    "vostro"
+  ],
+  "models": [
+    {
+      "rel": "台式机/Intel/Dell/Vostro/Vostro 3267_Vostro 3668",
+      "slug": "dell-vostro-3267-3668-efi",
+      "title_en": "Dell Vostro 3267 3668",
+      "folder": "Dell-Vostro-3267-3668",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Dell/Vostro/Vostro 3470",
+      "slug": "dell-vostro-3470-efi",
+      "title_en": "Dell Vostro 3470",
+      "folder": "Dell-Vostro-3470",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Dell/Vostro/Vostro 3671_Inspiron 3471",
+      "slug": "dell-vostro-3671-inspiron-3471-efi",
+      "title_en": "Dell Vostro 3671 Inspiron 3471",
+      "folder": "Dell-Vostro-3671-Inspiron-3471",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Dell/Vostro/Vostro 3681_Vostro 3881",
+      "slug": "dell-vostro-3681-3881-efi",
+      "title_en": "Dell Vostro 3681 3881",
+      "folder": "Dell-Vostro-3681-3881",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Dell/Vostro/Vostro 3800",
+      "slug": "dell-vostro-3800-efi",
+      "title_en": "Dell Vostro 3800",
+      "folder": "Dell-Vostro-3800",
+      "version": "1.0.8"
+    }
+  ]
+}
