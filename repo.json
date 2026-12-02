@@ -4,7 +4,7 @@
   "platform": "Intel",
   "device_type": "Desktop",
   "display_name": "Dell Vostro",
-  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Dell Vostro (5 models) — https://ocboot.com",
+  "description": "OpenCore EFI configurations for Dell Vostro Hackintosh.",
   "topics": [
     "hackintosh",
     "opencore",
