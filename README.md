@@ -17,11 +17,11 @@
 
 ## Supported Models
 
-- **Dell Vostro 3267 3668** — [EFI Download](https://github.com/ocboot/Dell-Vostro-Hackintosh-EFI/releases/download/latest/Dell-Vostro-3267-3668-EFI.7z) · [Details](https://ocboot.com/dell-vostro-3267-3668-efi/)
-- **Dell Vostro 3470** — [EFI Download](https://github.com/ocboot/Dell-Vostro-Hackintosh-EFI/releases/download/latest/Dell-Vostro-3470-EFI.7z) · [Details](https://ocboot.com/dell-vostro-3470-efi/)
-- **Dell Vostro 3671 Inspiron 3471** — [EFI Download](https://github.com/ocboot/Dell-Vostro-Hackintosh-EFI/releases/download/latest/Dell-Vostro-3671-Inspiron-3471-EFI.7z) · [Details](https://ocboot.com/dell-vostro-3671-inspiron-3471-efi/)
-- **Dell Vostro 3681 3881** — [EFI Download](https://github.com/ocboot/Dell-Vostro-Hackintosh-EFI/releases/download/latest/Dell-Vostro-3681-3881-EFI.7z) · [Details](https://ocboot.com/dell-vostro-3681-3881-efi/)
-- **Dell Vostro 3800** — [EFI Download](https://github.com/ocboot/Dell-Vostro-Hackintosh-EFI/releases/download/latest/Dell-Vostro-3800-EFI.7z) · [Details](https://ocboot.com/dell-vostro-3800-efi/)
+- **Dell Vostro 3267 3668** — [EFI Download](https://github.com/ocboot/Dell-Vostro-Hackintosh-EFI/releases/download/latest/Dell-Vostro-3267-3668-EFI.7z) · [Details](https://ocboot.com/dell-vostro-3267-3668-hackintosh-efi/)
+- **Dell Vostro 3470** — [EFI Download](https://github.com/ocboot/Dell-Vostro-Hackintosh-EFI/releases/download/latest/Dell-Vostro-3470-EFI.7z) · [Details](https://ocboot.com/dell-vostro-3470-hackintosh-efi/)
+- **Dell Vostro 3671 Inspiron 3471** — [EFI Download](https://github.com/ocboot/Dell-Vostro-Hackintosh-EFI/releases/download/latest/Dell-Vostro-3671-Inspiron-3471-EFI.7z) · [Details](https://ocboot.com/dell-vostro-3671-inspiron-3471-hackintosh-efi/)
+- **Dell Vostro 3681 3881** — [EFI Download](https://github.com/ocboot/Dell-Vostro-Hackintosh-EFI/releases/download/latest/Dell-Vostro-3681-3881-EFI.7z) · [Details](https://ocboot.com/dell-vostro-3681-3881-hackintosh-efi/)
+- **Dell Vostro 3800** — [EFI Download](https://github.com/ocboot/Dell-Vostro-Hackintosh-EFI/releases/download/latest/Dell-Vostro-3800-EFI.7z) · [Details](https://ocboot.com/dell-vostro-3800-hackintosh-efi/)
 
 ## Installation Guide
 
